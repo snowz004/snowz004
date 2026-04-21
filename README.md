@@ -1,6 +1,6 @@
-<h2 align="left">Hi 👋! My name is João Victor (Snowz) and I'm a student learning programming, from Vitória da Conquista - BA 🇧🇷</h2>
-<div align="center"> <img src="https://github-readme-stats.vercel.app/api?username=snowz004&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" height="150" /> <img src="https://github-readme-stats.vercel.app/api/top-langs?username=snowz004&layout=compact&langs_count=5&theme=dracula" height="150" /> </div>
-<img align="right" height="150" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" />
-<div align="left"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" /> <img width="12" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" /> <img width="12" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" /> </div>
-<div align="left"> <a href="mailto:SEUEMAILAQUI@gmail.com" target="_blank"> <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&color=D14836&logoColor=white&style=for-the-badge" height="35"/> </a> <a href="https://www.linkedin.com/in/SEULINKEDIN" target="_blank"> <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&color=0077B5&logoColor=white&style=for-the-badge" height="35"/> </a> </div>
-<br clear="both"> <img src="https://raw.githubusercontent.com/snowz004/snowz004/output/snake.svg" alt="Snake animation" />
+<h1 align="left">Hey 👋 What's up?</h1>
+<p align="left">My name is João Victor (Snowz) and I'm a student learning programming, from Vitória da Conquista - BA 🇧🇷</p>
+<h2 align="left">About me</h2>
+<p align="left"> ✨ Creating bugs since 2026<br> 📚 I'm currently learning C++ and programming fundamentals<br> 🎯 Goals: build real projects and become a solid developer<br> 🎲 Fun fact: I like logic more than aesthetics </p>
+<h2 align="left">I code with</h2>
+<div align="left"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo" /> <img width="12" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo" /> <img width="12" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo" /> </div>
